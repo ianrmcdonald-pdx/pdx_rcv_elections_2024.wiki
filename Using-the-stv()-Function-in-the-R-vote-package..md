@@ -10,6 +10,10 @@ As you have seen, the essential idea with an RCV election is:
 
 2.  We count the number of first place ballots.  Any candidate that exceeds a threshold wins a seat. The threshold is determined by the number of seats awarded.
 
-In the simplest case of a single winner, the threshold is 50% + 1 votes.  If someone gets that percentage of first place votes, we have a winner.
+3.  In the simplest case of a single winner, the threshold is 50% + 1 votes.  If someone gets that percentage of first place votes, we have a winner.  None of the other rankings matter.
 
-3.  If no one meets the threshold, we identify the candidate with the smallest number of first place votes.  That candidate is eliminated.  
+4.  If no one meets the threshold, we identify the candidate with the smallest number of first place votes.  That candidate is eliminated. We examine the ballots for the eliminated candidate.  The second ranking of those ballots are added to the total for those candidates.
+
+5.  We repeat the process, going down the rankings for eliminated candidates, until someone crosses the threshold.
+
+6.  For races with multiple winners, things gets a little more complicated.  The threshold for victory is:  1 / (seats + 1).  Since Portland City Council races have three winners, the threshold is 25% of all voters (plus one vote).  
