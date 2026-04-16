@@ -1,6 +1,6 @@
-### **Here's the email I sent on April 16 and instructions for one small additional change###
+### Here's the email I sent on April 16 and instructions for one small additional change###
 
-Here's the email, with an additional step (step 3) in the instructions below.
+Below is the email, with an additional step (step 3) in the instructions below.
 
 You see 332,969 records because each race has a ballot ID for every ballot cast in the entire election, regardless of council district.  The number of ballots cast in each individual district is much smaller.  And the mayor's race has some ballots like that, though a lot fewer.
 
@@ -39,7 +39,9 @@ For the District 4 Mitch Green exercise, do this:
                select(!c(recordID, precinct))        
 
 4.  Run the stv() function for ballots from that precinct, with three winners.  Use this syntax: 
-               my_stv_object <- stv(your_precinct_table, nseats = 3)
+
+         my_stv_object <- stv(your_precinct_table, nseats = 3)
+
 5.  stv() will generate an object that will appear as "large vote.stv" in the environment list.  
 6.  run the summary() function to generate a data table with vote totals round by round, e.g., my_summary <-  summary(my_stv_object).  
 
