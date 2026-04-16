@@ -4,6 +4,8 @@ Below is the email, with an additional step (step 3) in the instructions below.
 
 You see 332,969 records because each race has a ballot ID for every ballot cast in the entire election, regardless of council district.  The number of ballots cast in each individual district is much smaller.  And the mayor's race has some ballots like that, though a lot fewer.
 
+Specifically, I mean The way you can tell a ballot didn't actually count for a given race is you see "undervote" in each of the rank_1 to rank_6 columns.  
+
 There are two other problems you'll find, and I have preprocessed versions of each table that address them.
 
 1.  "Overvotes", where someone mistakenly votes two or more candidates with the same ranking.  In those cases, the value contains an end-of-line character "\n"
