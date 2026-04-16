@@ -1,4 +1,4 @@
-### Here's the email I sent on April 16 and instructions for one small additional change###
+### Here's the email I sent on April 16 and instructions for one small additional change
 
 Below is the email, with an additional step (step 3) in the instructions below.
 
