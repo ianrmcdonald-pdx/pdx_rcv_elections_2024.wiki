@@ -3,6 +3,8 @@
 
 # Using vote::stv() for District 4 Precincts
 
+Friday 4/18/2026
+
 Here is some more explanation for running ranked choice elections for
 individual precincts in District 4.
 
