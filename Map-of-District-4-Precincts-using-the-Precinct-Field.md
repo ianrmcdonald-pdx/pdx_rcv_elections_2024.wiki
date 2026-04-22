@@ -8,7 +8,9 @@ I adopted the scheme you see in the data to the precinct map, seen here:
 
 Excuse the lack of formatting for now...my hope is that you can see the precincts on the map and assess any clustering you might notice around the election results.  And the supporting code is available...if you're making progress, you can start to use the R mapping tools using the sf package as shown here.  
 
-None of this shows you a detailed map of the city.  If you know Portland, you know that the area west of the Willamette River, historically are wealthier and includes downtown.  Most of District 4 covers the area west of the river, but not all of it.  We can overlay this map on a more detailed Portland map going forward.  
+None of this shows you a detailed map of the city.  If you know Portland, you know that the area west of the Willamette River, historically are wealthier and includes downtown.  Most of District 4 covers the area west of the river, but not all of it.  We can overlay this map on a more detailed Portland map going forward. 
+
+The edges of the map show precincts that are very small, and just include pieces of precincts outside Multnomah County (in Washington and Clackamas counties).  These small chunks of the district's periphery will have many fewer voters than the bigger precincts. 
 
 Here's the code that generated the map in Rplot01.pdf:
 
