@@ -1,4 +1,4 @@
-# Counting *rank_1* ballots with *Dplyr* and *Tidyverse* {#overview}
+# Counting *rank_1* ballots with *Dplyr* and *Tidyverse*
 irm 3/8/2026
 
 Note: The name **Tidyverse** refers to a suite of modules with functionality extends and repackages the base R language. **Dplyr** is the name of the database module and sometimes you'll see the terms used interchangeably. The **Tidyverse** suite includes a graphics module **ggplot2**, a data import module **readr**, a date management module **lubridate**, and others. See [Tidyverse home page](https://tidyverse.org) for a complete listing and history.
